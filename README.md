@@ -118,7 +118,3 @@ Go to the Website Settings page.
 Update the restaurant name, address, email, and phone number.
 
 This information will automatically appear in the website's footer and contact page.
-
-Credits
-
-This project is based on the original repository restaurant-website-php-mysql by jairiidriss.
